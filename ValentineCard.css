@@ -1,0 +1,171 @@
+.valentine-container {
+  min-height: 100vh;
+  background: #e8e8e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card-content {
+  background: white;
+  width: 400px;
+  min-height: 600px;
+  padding: 3rem 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Title */
+.title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  line-height: 0.85;
+  margin: 0 0 3rem 0;
+  color: #000;
+  text-align: left;  /* Add this line */
+  width: 75%;       /* Add this line to make it span full width */
+}
+
+/* Vinyl */
+.vinyl-wrapper {
+  margin: 0 0 3rem 0;
+}
+
+.vinyl {
+  width: 200px;
+  height: 200px;
+  background: #000;
+  border-radius: 50%;
+  position: relative;
+  animation: spin 3s linear infinite;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Vinyl grooves */
+.groove {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.groove:nth-child(1) { inset: 10px; }
+.groove:nth-child(2) { inset: 18px; }
+.groove:nth-child(3) { inset: 26px; }
+.groove:nth-child(4) { inset: 34px; }
+.groove:nth-child(5) { inset: 42px; }
+.groove:nth-child(6) { inset: 50px; }
+.groove:nth-child(7) { inset: 58px; }
+.groove:nth-child(8) { inset: 66px; }
+.groove:nth-child(9) { inset: 74px; }
+.groove:nth-child(10) { inset: 82px; }
+
+/* Center label */
+.center-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60px;
+  height: 60px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Play Button in Center */
+/* Play Button in Center - Spin with the vinyl */
+.play-button-center {
+  width: 45px;
+  height: 45px;
+  background: transparent;
+  color: #000;
+  border: none;
+  cursor: pointer;
+  font-size: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+  position: relative;
+  /* Removed the counter-spin animation */
+}
+
+/* Paused state is no longer needed since we're not counter-rotating */
+
+.play-button-center:hover {
+  transform: scale(1.1);
+  color: #333;
+}
+
+.play-button-center:active {
+  transform: scale(0.95);
+}
+
+/* Event Info */
+.event-info {
+  margin-bottom: 2rem;
+}
+
+.event-info h2 {
+  font-size: 1rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  margin: 0 0 0.75rem 0;
+  color: #000;
+}
+
+.event-info p {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  margin: 0;
+  color: #000;
+}
+
+/* Footer */
+.footer {
+  margin-top: auto;
+}
+
+.footer p {
+  font-size: 0.7rem;
+  margin: 0.25rem 0;
+  color: #000;
+  font-weight: 600;
+}
+
+.footer .website {
+  font-weight: 900;
+  letter-spacing: 0.03em;
+}
+
+/* Add this to your CSS file */
+.vinyl.paused {
+  animation-play-state: paused;
+}
+
+/* Vinyl wrapper needs to be positioned */
+.vinyl-wrapper {
+  margin: 0 0 3rem 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+
+
